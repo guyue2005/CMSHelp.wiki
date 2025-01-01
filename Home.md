@@ -18,7 +18,7 @@ cloud-media-sync（cms）--- 云端媒体库同步工具
 
 监控上传（只上传emby生成的标准格式的媒体图片）
 
-自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和nfo，这个交给emby就行了）
+自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`，这个交给emby就行了）
 
 emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
 
@@ -30,7 +30,7 @@ emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUr
 
 > 使用增量同步前，必须执行完成一次全量同步
 
-> 注：cms地址： [http://127.0.0.1:9527⁠](http://127.0.0.1:9527/) 、emby302地址为： [http://127.0.0.1:9096⁠](http://127.0.0.1:9096/)
+> 注：cms地址： [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 、emby302地址为： [`http://127.0.0.1:9096⁠`](http://127.0.0.1:9096/)
 
 > 注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。
 
@@ -76,11 +76,15 @@ services:
 | `EMBY_API_KEY`         | —                                   | 是       | EMBY_API_KEY                                                                                     |
 | `IMAGE_CACHE_POLICY`   | `3`                                 | 是       | EMBY图片缓存策略, 包括主页、详情页、图片库的原图。<br>0: 不同尺寸设备共用一份缓存，先访问先缓存，空间占用最小，但存在小屏先缓存大屏看的图片模糊问题。<br>1: 不同尺寸设备分开缓存，空间占用适中，命中率低下，但契合 emby 的图片缩放处理。<br>2: 不同尺寸设备共用一份缓存，空间占用最大，移除 emby 的缩放参数，直接原图高清显示。<br>3: 关闭 nginx 缓存功能，已缓存文件不做处理。 |
 
-如果你熟悉emby2Alist，可以创建 config/constant.js 进行高级配置，优先级高于 EMBY_HOST_PORT、EMBY_API_KEY、IMAGE_CACHE_POLICY，小白请忽略。
+如果你熟悉`emby2Alist`，可以创建 `config/constant.js` 进行高级配置，优先级高于 `EMBY_HOST_PORT`、`EMBY_API_KEY`、`IMAGE_CACHE_POLICY`，小白请忽略。
 
-3. 运行 docker-compose -f cms.yml up -d ，等待部署完成
+3. 运行 
+```yaml 
+docker-compose -f cms.yml up -d 
+```
+ 等待部署完成
 
-4. 访问 [http://127.0.0.1:9527⁠](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
+4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
 
 5. 配置全量同步参数，并执行全量同步
 
