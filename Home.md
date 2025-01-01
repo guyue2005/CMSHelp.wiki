@@ -68,6 +68,33 @@ services:
       - IMAGE_CACHE_POLICY=3
 ```
 
+使用 docker run -itd 命令安装
+
+```yaml
+docker run -itd \
+  --name cloud-media-sync \
+  --privileged \
+  -p 9527:9527 \
+  -p 9096:9096 \
+  -p 22:22 \
+  -v ./config:/config \
+  -v ./logs:/logs \
+  -v ./cache:/var/cache/nginx/emby \
+  -v /data/media:/media \
+  -e PUID=0 \
+  -e PGID=0 \
+  -e UMASK=022 \
+  -e TZ=Asia/Shanghai \
+  -e RUN_ENV=online \
+  -e ADMIN_USERNAME=admin \
+  -e ADMIN_PASSWORD=admin \
+  -e EMBY_HOST_PORT=http://172.17.0.1:8096 \
+  -e EMBY_API_KEY= \
+  -e IMAGE_CACHE_POLICY=3 \
+  imaliang/cloud-media-sync:latest
+```
+
+
 | 环境变量              | 示例值                              | 是否必填 | 描述                                                                                             |
 |-----------------------|-------------------------------------|----------|--------------------------------------------------------------------------------------------------|
 | `ADMIN_USERNAME`       | `admin`                             | 是       | 账号                                                                                            |
