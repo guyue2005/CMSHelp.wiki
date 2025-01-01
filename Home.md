@@ -76,7 +76,7 @@ services:
 | `EMBY_API_KEY`         | —                                   | 是       | EMBY_API_KEY                                                                                     |
 | `IMAGE_CACHE_POLICY`   | `3`                                 | 是       | EMBY图片缓存策略, 包括主页、详情页、图片库的原图。<br>0: 不同尺寸设备共用一份缓存，先访问先缓存，空间占用最小，但存在小屏先缓存大屏看的图片模糊问题。<br>1: 不同尺寸设备分开缓存，空间占用适中，命中率低下，但契合 emby 的图片缩放处理。<br>2: 不同尺寸设备共用一份缓存，空间占用最大，移除 emby 的缩放参数，直接原图高清显示。<br>3: 关闭 nginx 缓存功能，已缓存文件不做处理。 |
 
-如果你熟悉`emby2Alist`，可以创建 `config/constant.js` 进行高级配置，优先级高于 `EMBY_HOST_PORT`、`EMBY_API_KEY`、`IMAGE_CACHE_POLICY`，小白请忽略。
+如果你熟悉[`emby2Alist`](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)，可以创建 `config/constant.js` 进行高级配置，优先级高于 `EMBY_HOST_PORT`、`EMBY_API_KEY`、`IMAGE_CACHE_POLICY`，小白请忽略。
 
 3. 运行 
 ```yaml 
