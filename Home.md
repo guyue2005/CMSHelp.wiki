@@ -6,9 +6,9 @@ cloud-media-sync（cms）--- 云端媒体库同步工具
 
 本项目基于 [python-115⁠](https://github.com/ChenyangGao/web-mount-packs)，懂代码的可以看看，非常强大。
 
-致谢：尽贫·禁评DDSRem
+致谢：尽贫·禁评 DDSRem
 
-[TG反馈群⁠](https://t.me/+v08KwCO7jH0xNjZl)
+[**TG反馈群⁠**](https://t.me/+v08KwCO7jH0xNjZl)
 
 ## 主要功能
 
