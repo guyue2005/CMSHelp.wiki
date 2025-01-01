@@ -1,6 +1,6 @@
 # Cloud Media Sync 帮助说明
 ## 简介
-cloud-media-sync（cms）--- 云端媒体库同步工具
+cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 > 监控115文件夹，生成emby可以识别的strm文件，支持增量，支持emby302。
 
@@ -101,3 +101,4 @@ docker-compose -f cms.yml up -d
 ## 更新说明
 
 ## 注意事项
+CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
