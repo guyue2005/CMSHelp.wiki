@@ -1,4 +1,4 @@
-# Cloud Media Sync
+# Cloud Media Sync 帮助说明
 ## 简介
 cloud-media-sync（cms）--- 云端媒体库同步工具
 
