@@ -34,7 +34,7 @@ emby302（集成的[emby2Alist⁠](https://github.com/bpking1/embyExternalUrl/tr
 
 注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。
 
-# 安装步骤
+## 安装步骤
 1.创建cms文件夹
 
 2.cms文件夹下创建cms.yml文件，内容如下
@@ -67,4 +67,6 @@ services:
       - EMBY_API_KEY=
       - IMAGE_CACHE_POLICY=3
 ```
-## 变量说明
+## 更新说明
+
+## 注意事项
