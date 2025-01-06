@@ -8,6 +8,8 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 > 致谢：`尽贫·禁评` `DDSRem`
 
+> 致谢：`Black_Plum` `HuLuXi` 提供相关的教程
+
 > [**TG反馈群⁠**](https://t.me/+v08KwCO7jH0xNjZl)
 
 ## 主要功能
