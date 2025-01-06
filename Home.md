@@ -12,20 +12,16 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 ## 主要功能
 
-全量同步
-
-增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）
-
-监控上传（只上传emby生成的标准格式的媒体图片）
-
-自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`，这个交给emby就行了）
-
-emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
-
-企业微信菜单交互
-
-115扫码登录
-
+1. 全量同步
+2. 增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）
+3. 监控上传（只上传emby生成的标准格式的媒体图片）
+4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`，这个交给emby就行了）
+5. emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
+6. 企业微信菜单交互
+7. 115扫码登录
+8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））
+9. 热门订阅（支持订阅tg的115或阿里云资源频道）
+10. 入库通知
 > 特点：生成拥有最快起播速度的strm直连；增量同步采用115生活事件，只需要请求一次接口就能知晓所有变动；自动整理会使用115的接口进行批量的重命名和移动；故已经最大程度的减少了对115接口的请求次数，减小风控几率。
 
 > 使用增量同步前，必须执行完成一次全量同步
@@ -66,6 +62,7 @@ services:
       - EMBY_HOST_PORT=http://172.17.0.1:8096
       - EMBY_API_KEY=
       - IMAGE_CACHE_POLICY=3
+      - CMS_API_TOKEN=cloud_media_sync
 ```
 
 使用 docker run -itd 命令安装
@@ -91,6 +88,7 @@ docker run -itd \
   -e EMBY_HOST_PORT=http://172.17.0.1:8096 \
   -e EMBY_API_KEY= \
   -e IMAGE_CACHE_POLICY=3 \
+  -e CMS_API_TOKEN=cloud_media_sync \
   imaliang/cloud-media-sync:latest
 ```
 
@@ -99,6 +97,7 @@ docker run -itd \
 |-----------------------|-------------------------------------|----------|--------------------------------------------------------------------------------------------------|
 | `ADMIN_USERNAME`       | `admin`                             | 是       | 账号                                                                                            |
 | `ADMIN_PASSWORD`       | `admin`                             | 是       | 密码                                                                                            |
+| `CMS_API_TOKEN`        | `cloud_media_sync`                  | 否       | cms 的 api token                                                                                            |
 | `EMBY_HOST_PORT`       | `http://172.17.0.1:8096`           | 是       | EMBY地址                                                                                         |
 | `EMBY_API_KEY`         | —                                   | 是       | EMBY_API_KEY                                                                                     |
 | `IMAGE_CACHE_POLICY`   | `3`                                 | 是       | EMBY图片缓存策略, 包括主页、详情页、图片库的原图。<br>0: 不同尺寸设备共用一份缓存，先访问先缓存，空间占用最小，但存在小屏先缓存大屏看的图片模糊问题。<br>1: 不同尺寸设备分开缓存，空间占用适中，命中率低下，但契合 emby 的图片缩放处理。<br>2: 不同尺寸设备共用一份缓存，空间占用最大，移除 emby 的缩放参数，直接原图高清显示。<br>3: 关闭 nginx 缓存功能，已缓存文件不做处理。 |
@@ -124,6 +123,13 @@ docker-compose -f cms.yml up -d
 6. 全量同步完后，之后关于你同步的文件夹里的变动由增量同步完成
 
 由于增量同步依赖115生活事件，所以无法同步文件重命名，不过文件重命名后并不影响直连的获取，所以影响不大。
+
+7.emby入库通知
+URL: [`http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync⁠`](http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync)
+
+请求内容类型: `application/json`
+
+Events: 勾选媒体`添加`、`删除`
 
 ## 更新说明
 
