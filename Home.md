@@ -24,13 +24,15 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））
 9. 热门订阅（支持订阅tg的115或阿里云资源频道）
 10. 入库通知
+> [!NOTE]
 > 特点：生成拥有最快起播速度的strm直连；增量同步采用115生活事件，只需要请求一次接口就能知晓所有变动；自动整理会使用115的接口进行批量的重命名和移动；故已经最大程度的减少了对115接口的请求次数，减小风控几率。
 
+> [!TIP]
 > 使用增量同步前，必须执行完成一次全量同步
 
-> 注：cms地址： [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 、emby302地址为： [`http://127.0.0.1:9096⁠`](http://127.0.0.1:9096/)
-
-> 注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。
+> [!WARNING]
+> 注：cms地址： [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 、emby302地址为： [`http://127.0.0.1:9096⁠`](http://127.0.0.1:9096/)<br>
+注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。
 
 ## 安装步骤
 1. 创建cms文件夹
@@ -114,12 +116,13 @@ docker-compose -f cms.yml up -d
 
 4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
 
-5. 配置全量同步参数，并执行全量同步
+5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 
 如果你的媒体库不在一个文件夹里，就执行多次全量同步，一定要第一个文件夹同步完成后再执行下一个。
 
 一个文件夹只需要执行全量同步成功一次即可
 
+> [!WARNING]
 > 建议先测试一个小库，彻底搞懂怎么玩后再同步大库。
 
 6. 全量同步完后，之后关于你同步的文件夹里的变动由增量同步完成
@@ -127,11 +130,13 @@ docker-compose -f cms.yml up -d
 由于增量同步依赖115生活事件，所以无法同步文件重命名，不过文件重命名后并不影响直连的获取，所以影响不大。
 
 7.emby入库通知
-URL: [`http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync⁠`](http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync)
+
+URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#emby-%E9%80%9A%E7%9F%A5%E8%AE%BE%E7%BD%AE)
 
 请求内容类型: `application/json`
 
-Events: 勾选媒体`添加`、`删除`
+> [!IMPORTANT]
+> Events: 勾选媒体`添加`、`删除`
 
 ## 更新说明
 > 可以使用watchtower 来更新所有的容器
@@ -149,4 +154,5 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtow
 ```
 
 ## 注意事项
-CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
+> [!TIP]
+> CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
