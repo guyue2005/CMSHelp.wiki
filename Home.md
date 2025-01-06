@@ -38,7 +38,7 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 1. 创建cms文件夹
 2. cms文件夹下创建cms.yml文件，内容如下
 <details>
-<summary>点击展开YAL内容</summary>
+<summary>点击展开YML内容</summary>
 
 ```yaml
 version: '3.5'
