@@ -132,6 +132,14 @@ URL: [`http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync⁠`](http:
 Events: 勾选媒体`添加`、`删除`
 
 ## 更新说明
+> 可以使用watchtower 来更新所有的容器
+```yaml 
+docker run -d \
+  --name watchtower \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  containrrr/watchtower \
+  --schedule "0 */2 * * *"
+```
 
 ## 注意事项
 CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
