@@ -34,9 +34,8 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 > 注：cms地址： [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 、emby302地址为： [`http://127.0.0.1:9096⁠`](http://127.0.0.1:9096/)<br>
 注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。
 
-## 安装步骤
+## 安装步骤 
 1. 创建cms文件夹
-
 2. cms文件夹下创建cms.yml文件，内容如下
 
 ```yaml
@@ -113,6 +112,11 @@ docker run -itd \
 docker-compose -f cms.yml up -d 
 ```
  等待部署完成
+> [!TIP]
+> 其他安装教程 
+ - 群晖NAS 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#%E7%BE%A4%E6%99%96nas)
+ - Portainer 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#portainer-%E5%AE%89%E8%A3%85)
+- 1panel 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#1panel)
 
 4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
 
