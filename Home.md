@@ -143,5 +143,10 @@ docker run -d \
   --schedule "0 */2 * * *"
 ```
 
+> 手动更新命令
+```yaml 
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtower -cR cloud-media-sync
+```
+
 ## 注意事项
 CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
