@@ -37,6 +37,8 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 ## 安装步骤 
 1. 创建cms文件夹
 2. cms文件夹下创建cms.yml文件，内容如下
+<details>
+<summary>点击展开YAL内容</summary>
 
 ```yaml
 version: '3.5'
@@ -68,7 +70,11 @@ services:
       - CMS_API_TOKEN=cloud_media_sync
 ```
 
-使用 docker run -itd 命令安装
+</details>
+
+> 使用 docker run -itd 命令安装
+<details>
+<summary>点击展开SSH内容</summary>
 
 ```yaml
 docker run -itd \
@@ -95,6 +101,7 @@ docker run -itd \
   imaliang/cloud-media-sync:latest
 ```
 
+</details>
 
 | 环境变量              | 示例值                              | 是否必填 | 描述                                                                                             |
 |-----------------------|-------------------------------------|----------|--------------------------------------------------------------------------------------------------|
