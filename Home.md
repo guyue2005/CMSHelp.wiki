@@ -14,12 +14,12 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 ## 主要功能
 
-1. 全量同步
-2. 增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）
-3. 监控上传（只上传emby生成的标准格式的媒体图片）
-4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`，这个交给emby就行了）
+1. 全量同步 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%A2%9E%E9%87%8F%E5%90%8C%E6%AD%A5)
+2. 增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%A2%9E%E9%87%8F%E5%90%8C%E6%AD%A5)
+3. 监控上传（只上传emby生成的标准格式的媒体图片）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/5.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E7%9B%91%E6%8E%A7%E4%B8%8A%E4%BC%A0)
+4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/5.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E8%87%AA%E5%8A%A8%E6%95%B4%E7%90%86)
 5. emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
-6. 企业微信菜单交互
+6. 企业微信菜单交互 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E9%85%8D%E7%BD%AE)
 7. 115扫码登录 说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#115%E8%B4%A6%E5%8F%B7)
 8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/3.%E8%BD%AC%E5%AD%98%E4%B8%8B%E8%BD%BD)
 9. 热门订阅（支持订阅tg的115或阿里云资源频道）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/1.%E7%83%AD%E9%97%A8%E6%8E%A8%E8%8D%90)
