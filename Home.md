@@ -123,7 +123,7 @@ docker-compose -f cms.yml up -d
 > 其他安装教程 
  - 群晖NAS 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BE%A4%E6%99%96nas)
  - Portainer 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
-- 1panel 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
+- 1panel 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
 
 4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
 
