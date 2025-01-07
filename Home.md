@@ -1,4 +1,5 @@
 # Cloud Media Sync 帮助说明
+Docker 地址:[`cloud-media-sync`](https://hub.docker.com/r/imaliang/cloud-media-sync)
 ## 简介
 cloud-media-sync（CMS）--- 云端媒体库同步工具
 
@@ -166,4 +167,4 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtow
 
 ## 注意事项
 > [!TIP]
-> CMS运行全量之前，提前安装好`emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
+> CMS运行全量之前，提前安装好`Emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
