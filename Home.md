@@ -142,7 +142,7 @@ docker-compose -f cms.yml up -d
 
 7.emby入库通知
 
-URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#emby-%E9%80%9A%E7%9F%A5%E8%AE%BE%E7%BD%AE)
+URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E9%80%9A%E7%9F%A5)
 
 请求内容类型: `application/json`
 
