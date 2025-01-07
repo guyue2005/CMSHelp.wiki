@@ -20,10 +20,10 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`，这个交给emby就行了）
 5. emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
 6. 企业微信菜单交互
-7. 115扫码登录
-8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））
-9. 热门订阅（支持订阅tg的115或阿里云资源频道）
-10. 入库通知
+7. 115扫码登录 说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#115%E8%B4%A6%E5%8F%B7)
+8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/3.%E8%BD%AC%E5%AD%98%E4%B8%8B%E8%BD%BD)
+9. 热门订阅（支持订阅tg的115或阿里云资源频道）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/1.%E7%83%AD%E9%97%A8%E6%8E%A8%E8%8D%90)
+10. 入库通知 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E5%88%B7%E6%96%B0)
 > [!NOTE]
 > 特点：生成拥有最快起播速度的strm直连；增量同步采用115生活事件，只需要请求一次接口就能知晓所有变动；自动整理会使用115的接口进行批量的重命名和移动；故已经最大程度的减少了对115接口的请求次数，减小风控几率。
 
