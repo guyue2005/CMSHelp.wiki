@@ -168,4 +168,4 @@ docker run --rm -v /var/run/docker.sock:/var/run/docker.sock containrrr/watchtow
 
 ## 注意事项
 > [!TIP]
-> CMS运行全量之前，提前安装好`Emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant)
+> CMS运行全量之前，提前安装好`Emby`服务端 和[`Emby神医助手`](https://github.com/sjtuross/StrmAssistant),以及[`MoviePilot`](https://github.com/jxxghp/MoviePilot)
