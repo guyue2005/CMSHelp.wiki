@@ -38,8 +38,12 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 ## 安装步骤 
 1. 创建cms文件夹
 2. cms文件夹下创建cms.yml文件，内容如下
+
+> Docker Compose 安装
+
 <details>
 <summary>点击展开YML内容</summary>
+
 
 ```yaml
 version: '3.5'
@@ -73,9 +77,12 @@ services:
 
 </details>
 
-> 使用 docker run -itd 命令安装
+>Docker CLI 安装
+
+ 使用 docker run -itd 命令
+
 <details>
-<summary>点击展开SSH内容</summary>
+<summary>点击展开命令内容</summary>
 
 ```yaml
 docker run -itd \
@@ -116,41 +123,41 @@ docker run -itd \
 如果你熟悉[`emby2Alist`](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)，可以创建 `config/constant.js` 进行高级配置，优先级高于 `EMBY_HOST_PORT`、`EMBY_API_KEY`、`IMAGE_CACHE_POLICY`，小白请忽略。
 
 3. 运行 
+
 ```yaml 
 docker-compose -f cms.yml up -d 
 ```
- 等待部署完成
-> [!TIP]
-> 其他安装教程 
- - 群晖NAS 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BE%A4%E6%99%96nas)
- - 威联通 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E5%A8%81%E8%81%94%E9%80%9Anas)
- - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
-- 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
+   - 等待部署完成
 
-4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
+4. ⚠️ 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
 
 5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 
-如果你的媒体库不在一个文件夹里，就执行多次全量同步，一定要第一个文件夹同步完成后再执行下一个。
-
-一个文件夹只需要执行全量同步成功一次即可
+   - 如果你的媒体库不在一个文件夹里，就执行多次全量同步，一定要第一个文件夹同步完成后再执行下一个。
+   - 一个文件夹只需要执行全量同步成功一次即可
 
 > [!WARNING]
 > 建议先测试一个小库，彻底搞懂怎么玩后再同步大库。
 
 6. 全量同步完后，之后关于你同步的文件夹里的变动由增量同步完成
+   - 由于增量同步依赖115生活事件，所以无法同步文件重命名，不过文件重命名后并不影响直连的获取，所以影响不大。
 
-由于增量同步依赖115生活事件，所以无法同步文件重命名，不过文件重命名后并不影响直连的获取，所以影响不大。
-
-7.emby入库通知
-
-URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E9%80%9A%E7%9F%A5)
-
-请求内容类型: `application/json`
+7. emby入库通知
+   - URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E9%80%9A%E7%9F%A5)
+   - 请求内容类型: `application/json`
 
 > [!IMPORTANT]
 > Events: 勾选媒体`添加`、`删除`
 
+## 其他安装教程
+
+> [!TIP]
+> 找到合适你的安装教程,持续更新中
+ 
+   - 群晖NAS 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BE%A4%E6%99%96nas)
+   - 威联通 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E5%A8%81%E8%81%94%E9%80%9Anas)
+   - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
+   - 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
 ## 更新说明
 > 可以使用watchtower 来更新所有的容器
 ```yaml 
