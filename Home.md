@@ -90,7 +90,6 @@ docker run -itd \
   --privileged \
   -p 9527:9527 \
   -p 9096:9096 \
-  -p 22:22 \
   -v ./config:/config \
   -v ./logs:/logs \
   -v ./cache:/var/cache/nginx/emby \
