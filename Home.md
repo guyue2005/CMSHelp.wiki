@@ -127,7 +127,7 @@ docker-compose -f cms.yml up -d
  - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
 - 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
 
-4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 核心配置，扫码登录115，完成strm配置
+4. 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
 
 5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 
