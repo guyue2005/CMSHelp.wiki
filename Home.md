@@ -130,7 +130,7 @@ docker-compose -f cms.yml up -d
 
 4. ⚠️ 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
 
-5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
+5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 
    - 如果你的媒体库不在一个文件夹里，就执行多次全量同步，一定要第一个文件夹同步完成后再执行下一个。
    - 一个文件夹只需要执行全量同步成功一次即可
