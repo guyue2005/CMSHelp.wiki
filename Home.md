@@ -9,7 +9,7 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 > 致谢：`尽贫·禁评` `DDSRem`
 
-> 致谢：`Black_Plum` `HuLuXi` 提供相关容器安装环境教程
+> 致谢：`Black_Plum` `HuLuXi` `ruanchenhui`提供相关容器安装环境教程
 
 > [**TG反馈群⁠**](https://t.me/cloud_media_sync)
 
@@ -157,7 +157,10 @@ docker-compose -f cms.yml up -d
    - 威联通 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E5%A8%81%E8%81%94%E9%80%9Anas)
    - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
    - 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
+   - 绿联 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BB%BF%E8%81%94)
+
 ## 更新说明
+
 > 可以使用watchtower 来更新所有的容器
 ```yaml 
 docker run -d \
