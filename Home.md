@@ -21,13 +21,13 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 1. 全量同步 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 2. 增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%A2%9E%E9%87%8F%E5%90%8C%E6%AD%A5)
 3. 监控上传（只上传emby生成的标准格式的媒体图片）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/5.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E7%9B%91%E6%8E%A7%E4%B8%8A%E4%BC%A0)
-4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/5.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E8%87%AA%E5%8A%A8%E6%95%B4%E7%90%86)
+4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E8%87%AA%E5%8A%A8%E6%95%B4%E7%90%86)
 5. emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
-6. 企业微信菜单交互 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E9%85%8D%E7%BD%AE)
-7. 115扫码登录 说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#115%E8%B4%A6%E5%8F%B7)
+6. 企业微信菜单交互 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E9%85%8D%E7%BD%AE)
+7. 115扫码登录 说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#115%E8%B4%A6%E5%8F%B7)
 8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/3.%E8%BD%AC%E5%AD%98%E4%B8%8B%E8%BD%BD)
 9. 热门订阅（支持订阅tg的115或阿里云资源频道）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/1.%E7%83%AD%E9%97%A8%E6%8E%A8%E8%8D%90)
-10. 入库通知 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E5%88%B7%E6%96%B0)
+10. 入库通知 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E5%88%B7%E6%96%B0)
 > [!NOTE]
 > 特点：生成拥有最快起播速度的strm直连；增量同步采用115生活事件，只需要请求一次接口就能知晓所有变动；自动整理会使用115的接口进行批量的重命名和移动；故已经最大程度的减少了对115接口的请求次数，减小风控几率。
 
@@ -143,7 +143,7 @@ docker-compose -f cms.yml up -d
 ```
    - 等待部署完成
 
-4. ⚠️ 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
+4. ⚠️ 访问 [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 进行 `核心配置` 说明查看 [[Wiki]](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE)，扫码登录115，完成strm配置
 
 5. 配置全量同步参数，并执行全量同步 说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 
@@ -157,7 +157,7 @@ docker-compose -f cms.yml up -d
    - 由于增量同步依赖115生活事件，所以无法同步文件重命名，不过文件重命名后并不影响直连的获取，所以影响不大。
 
 7. emby入库通知
-   - URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E9%80%9A%E7%9F%A5)
+   - URL: http://172.17.0.1:9527/api/emby/webhook?token=cloud_media_sync 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E9%80%9A%E7%9F%A5)
    - 请求内容类型: `application/json`
 
 > [!IMPORTANT]
@@ -168,11 +168,11 @@ docker-compose -f cms.yml up -d
 > [!TIP]
 > 找到合适你的安装教程,持续更新中
  
-   - 群晖NAS 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BE%A4%E6%99%96nas)
-   - 威联通 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E5%A8%81%E8%81%94%E9%80%9Anas)
-   - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
-   - 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
-   - 绿联 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BB%BF%E8%81%94)
+   - 群晖NAS 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BE%A4%E6%99%96nas)
+   - 威联通 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E5%A8%81%E8%81%94%E9%80%9Anas)
+   - Portainer 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#portainer-%E5%AE%89%E8%A3%85)
+   - 1panel 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#1panel)
+   - 绿联 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E5%AE%B9%E5%99%A8%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B#%E7%BB%BF%E8%81%94)
 
 ## 更新说明
 
