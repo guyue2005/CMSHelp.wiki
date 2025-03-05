@@ -21,7 +21,7 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 1. 全量同步 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5)
 2. 增量同步（全自动，依赖115生活事件，也就是说你必须打开最近记录）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/4.%E6%95%B0%E6%8D%AE%E5%90%8C%E6%AD%A5#%E5%A2%9E%E9%87%8F%E5%90%8C%E6%AD%A5)
 3. 监控上传（只上传emby生成的标准格式的媒体图片）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/5.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E7%9B%91%E6%8E%A7%E4%B8%8A%E4%BC%A0)
-4. 自动整理（依赖[**MoviePilot**⁠](https://github.com/jxxghp/MoviePilot)进行媒体识别，只进行媒体整理和重命名，不会刮削图片和`nfo`）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E8%87%AA%E5%8A%A8%E6%95%B4%E7%90%86)
+4. 自动整理（进行媒体整理和重命名，不会刮削图片和`nfo`）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/6.%E4%B8%8A%E4%BC%A0%E4%B8%8E%E6%95%B4%E7%90%86#%E8%87%AA%E5%8A%A8%E6%95%B4%E7%90%86)
 5. emby302（集成的[**emby2Alist⁠**](https://github.com/bpking1/embyExternalUrl/tree/main/emby2Alist)）
 6. 企业微信菜单交互 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/8.%E6%B6%88%E6%81%AF%E9%85%8D%E7%BD%AE#%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E9%85%8D%E7%BD%AE)
 7. 115扫码登录 说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#115%E8%B4%A6%E5%8F%B7)
