@@ -36,7 +36,7 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 
 > [!WARNING]
 > 注：cms地址： [`http://127.0.0.1:9527⁠`](http://127.0.0.1:9527/) 、emby302地址为： [`http://127.0.0.1:9096⁠`](http://127.0.0.1:9096/)<br>
-注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/9.%E4%BD%BF%E7%94%A8%E4%B8%AD%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98#115%E7%94%9F%E6%B4%BB%E4%BA%8B%E4%BB%B6)
+注：如果你发现无法增量同步，请先看一下115生活事件里是否有记录，没有就不会同步。说明查看 [Wiki](https://github.com/guyue2005/CMSHelp/wiki/%E4%BD%BF%E7%94%A8%E4%B8%AD%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98#115%E7%94%9F%E6%B4%BB%E4%BA%8B%E4%BB%B6)
 
 ## 安装步骤 
 1. 创建cms文件夹
@@ -129,7 +129,7 @@ docker run -itd \
 | `ADMIN_PASSWORD`       | `admin`                             | 是       | 密码                                                                                            |
 | `CMS_API_TOKEN`        | `cloud_media_sync`                  | 否       | cms 的 api token                                                                                            |
 | `EMBY_HOST_PORT`       | `http://172.17.0.1:8096`           | 是       | EMBY地址                                                                                         |
-| `EMBY_API_KEY`         | —                                   | 是       | EMBY_API_KEY  说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E4%BD%BF%E7%94%A8%E4%B8%AD%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98#%E8%8E%B7%E5%8F%96api%E5%AF%86%E5%8C%99)                                                                                   |
+| `EMBY_API_KEY`         | —                                   | 是       | EMBY_API_KEY  说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/%E4%BD%BF%E7%94%A8%E4%B8%AD%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98#%E8%8E%B7%E5%8F%96api%E5%AF%86%E5%8C%99)                                                                                   |
 | `IMAGE_CACHE_POLICY`   | `3`                                 | 是       | EMBY图片缓存策略, 包括主页、详情页、图片库的原图。<br>0: 不同尺寸设备共用一份缓存，先访问先缓存，空间占用最小，但存在小屏先缓存大屏看的图片模糊问题。<br>1: 不同尺寸设备分开缓存，空间占用适中，命中率低下，但契合 emby 的图片缩放处理。<br>2: 不同尺寸设备共用一份缓存，空间占用最大，移除 emby 的缩放参数，直接原图高清显示。<br>3: 关闭 nginx 缓存功能，已缓存文件不做处理。 |
 | `DONATE_CODE`   |  `CMS_XXX_XXX`                                 | 是       | 注意：用于激活pro功能，只允许单设备激活，多ip多设备激活次数过多会封捐赠码       |
 | `IS_HK_VP`        | `1`                  | 否       | 用于指定是否为香港VPS, IS_HK_VPS=1 为香港VPS（不是不需要加）                                                                                            |
