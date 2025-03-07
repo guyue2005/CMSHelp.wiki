@@ -28,6 +28,7 @@ cloud-media-sync（CMS）--- 云端媒体库同步工具
 8. 转存下载（支持115分享、磁力、ed2k、阿里云盘分享（会自动秒传到115））说明查看 [`WIki`](https://github.com/guyue2005/CMSHelp/wiki/3.%E8%BD%AC%E5%AD%98%E4%B8%8B%E8%BD%BD)
 9. 热门订阅（支持订阅tg的115或阿里云资源频道）说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/1.%E7%83%AD%E9%97%A8%E6%8E%A8%E8%8D%90)
 10. 入库通知 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/7.-%E6%A0%B8%E5%BF%83%E9%85%8D%E7%BD%AE#emby%E5%85%A5%E5%BA%93%E5%88%B7%E6%96%B0)
+11. 扩展功能- ALIST同步 说明查看 [`Wiki`](https://github.com/guyue2005/CMSHelp/wiki/9.%E6%89%A9%E5%B1%95%E5%8A%9F%E8%83%BD)
 > [!NOTE]
 > 特点：生成拥有最快起播速度的strm直连；增量同步采用115生活事件，只需要请求一次接口就能知晓所有变动；自动整理会使用115的接口进行批量的重命名和移动；故已经最大程度的减少了对115接口的请求次数，减小风控几率。
 
