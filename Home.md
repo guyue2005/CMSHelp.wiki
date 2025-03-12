@@ -117,7 +117,7 @@ docker run -itd \
   -e EMBY_API_KEY= \
   -e IMAGE_CACHE_POLICY=3 \
   -e CMS_API_TOKEN=cloud_media_sync \
-  -e CDONATE_CODE=CMS_XXX_XXX \
+  -e DONATE_CODE=CMS_XXX_XXX \
   --network cms-networks \
   imaliang/cloud-media-sync:latest
 ```
